@@ -6,7 +6,7 @@ function Navigation() {
     <nav className="navbar navbar-expand-sm navbar-light bg-white border-bottom shadow">
       <div className="container-fluid">
         <Link to="/" className="navbar-brand text-primary fw-semibold">
-          Fortgeschrittene Webentwicklung
+          F-WE
         </Link>
         <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
           <span className="navbar-toggler-icon"></span>
