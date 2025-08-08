@@ -32,6 +32,7 @@ function Personen() {
                   <tr>
                     <th>ID</th>
                     <th>Vorname</th>
+                    <th>Name</th>
                     <th>Firma</th>
                     <th>Abteilung</th>
                   </tr>
@@ -41,6 +42,7 @@ function Personen() {
                     <tr key={person.id}>
                       <td>{person.id}</td>
                       <td>{person.vorname}</td>
+                      <td>{person.name}</td>
                       <td>{person.firma}</td>
                       <td>{person.abteilung}</td>
                     </tr>
