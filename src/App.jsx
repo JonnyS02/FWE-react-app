@@ -10,11 +10,15 @@ function App() {
     <Router>
       <div className="d-flex flex-column min-vh-100">
         <Header />
-        <main className="flex-grow-1">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/personen" element={<Personen />} />
-          </Routes>
+        <main className="flex-grow-1 container my-4">
+          <div className="card shadow">
+            <div className="card-body">
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/personen" element={<Personen />} />
+              </Routes>
+            </div>
+          </div>
         </main>
         <Footer />
       </div>
