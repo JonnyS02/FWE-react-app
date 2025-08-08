@@ -2,10 +2,8 @@ import React from 'react';
 
 function Footer() {
   return (
-    <footer className="bg-white text-dark text-center py-3 mt-auto border-top">
-      <div className="container">
-        <p className="mb-0 text-muted">© 2025</p>
-      </div>
+    <footer className="pt-3 mt-5 border-top text-center">
+      <p className="text-body-secondary">© 2025 Shirin Saleh & Jonathan Stengl</p>
     </footer>
   );
 }
