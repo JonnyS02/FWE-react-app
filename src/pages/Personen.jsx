@@ -38,7 +38,7 @@ function Personen() {
                   </tr>
                 </thead>
                 <tbody>
-                  {personen.map(person => (
+                  {personen.filter(item => item.firma && item.abteilung).map(person => (
                     <tr key={person.id}>
                       <td>{person.id}</td>
                       <td>{person.vorname}</td>
