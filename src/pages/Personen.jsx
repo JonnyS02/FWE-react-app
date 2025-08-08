@@ -21,7 +21,7 @@ function Personen() {
   }, []);
 
   return (
-      <div className="card">
+      <div className="card shadow">
         <div className="card-header">
           <h2 className="mb-0">Personen</h2>
         </div>
