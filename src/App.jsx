@@ -4,6 +4,7 @@ import Header from './components/Header'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import Personen from './pages/Personen'
+import Formular from './pages/Formular'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/personen" element={<Personen />} />
+                <Route path="/formular" element={<Formular />} />
               </Routes>
         </main>
         <Footer />

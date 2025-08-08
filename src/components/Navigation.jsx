@@ -23,6 +23,11 @@ function Navigation() {
                 Personen
               </Link>
             </li>
+            <li className="nav-item">
+              <Link to="/formular" className="nav-link">
+                Formular
+              </Link>
+            </li>
           </ul>
         </div>
       </div>
