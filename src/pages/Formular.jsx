@@ -46,7 +46,7 @@ function Formular() {
     };
 
     return (
-        <div className="card shadow" style={{ maxWidth: '30rem' }}>
+        <div className="card shadow m-auto" style={{ maxWidth: '30rem' }}>
             <div className="card-header">
                 <h2>Formular für Personen</h2>
             </div>
