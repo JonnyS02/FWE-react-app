@@ -32,7 +32,7 @@ function Personen() {
                   <tr>
                     <th>ID</th>
                     <th>Vorname</th>
-                    <th>Name</th>
+                    <th>Nachname</th>
                     <th>Firma</th>
                     <th>Abteilung</th>
                   </tr>

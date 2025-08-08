@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 function Formular() {
     const [formData, setFormData] = useState({
         vorname: '',
-        nachname: '',
+        name: '',
         abteilung: '',
         firma: ''
     });
@@ -32,7 +32,7 @@ function Formular() {
                 alert('Person erfolgreich angelegt!');
                 setFormData({
                     vorname: '',
-                    nachname: '',
+                    name: '',
                     abteilung: '',
                     firma: ''
                 });
@@ -66,14 +66,14 @@ function Formular() {
                         />
                     </div>
                     <div className="mb-3">
-                        <label htmlFor="nachname" className="form-label">Nachname</label>
+                        <label htmlFor="name" className="form-label">Nachname</label>
                         <input 
                             type="text" 
                             className="form-control" 
-                            id="nachname" 
-                            name="nachname" 
+                            id="name"
+                            name="name"
                             placeholder="Mustermann"
-                            value={formData.nachname}
+                            value={formData.name}
                             onChange={handleChange}
                             required 
                         />
